@@ -1,0 +1,22 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large temporary raster downloads (keep CSVs/processed tables tracked)
+*.tif
+*.tiff
+*.nc
+*.gz
+*.tmp
+
